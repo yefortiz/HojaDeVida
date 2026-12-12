@@ -12,7 +12,7 @@ Página web personal con mi hoja de vida: líder de QA freelance, automatizació
 
 1. En GitHub, abre **Settings → Pages** del repositorio.
 2. En **Build and deployment**, elige **Deploy from a branch**.
-3. Selecciona la rama `main` y la carpeta `/ (root)`, y guarda.
+3. Selecciona la rama `master` y la carpeta `/ (root)`, y guarda.
 4. En unos minutos la página queda en `https://yefortiz.github.io/HojaDeVida/`.
 
 ## Editar
