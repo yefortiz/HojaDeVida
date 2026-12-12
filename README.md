@@ -1,6 +1,6 @@
 # Hoja de vida · Yefry Ortiz
 
-Página web personal con mi hoja de vida: líder de QA freelance, automatización de pruebas con Cypress e IA.
+Página web personal con mi hoja de vida: líder de QA freelance, automatización de pruebas con IA.
 
 ## Archivos
 
@@ -17,5 +17,5 @@ Página web personal con mi hoja de vida: líder de QA freelance, automatizació
 
 ## Editar
 
-Todo el texto está en `index.html`. Para agregar un correo de contacto, busca el comentario
-`Para agregar correo` en la sección de contacto y reemplaza `TU_CORREO`.
+Todo el texto está en `index.html`. Los datos de contacto (WhatsApp, correo y LinkedIn) aparecen
+en la parte superior y en la sección "¿Trabajamos juntos?".
