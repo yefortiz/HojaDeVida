@@ -146,6 +146,11 @@ p { margin: 0 0 12px; }
   background: var(--accent-soft); border-radius: var(--radius);
 }
 .cta .btn:not(.primary) { color: var(--text); }
+.contact { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 8px; }
+.contact li { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.contact span { min-width: 90px; font-weight: 700; }
+.contact a { color: var(--text); font-weight: 500; }
+.print-only { display: none; }
 
 .footer { padding: 40px 0; color: var(--muted); font-size: 14px; text-align: center; }
 
@@ -163,7 +168,7 @@ p { margin: 0 0 12px; }
   .hero { background: none; color: #000; padding: 0 0 12px; }
   .role { color: #000; }
   .meta { color: #333; }
-  .meta::after { content: " · linkedin.com/in/yefry-ortiz"; }
+  .print-only { display: block; }
   main section { padding: 14px 0 0; }
   h2 { font-size: 15pt; margin-bottom: 8px; }
   .cards li, .project, .skills > div { border: none; padding: 4px 0; }
