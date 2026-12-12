@@ -4,7 +4,8 @@ Página web personal con mi hoja de vida: líder de QA freelance, automatizació
 
 ## Archivos
 
-- `index.html`: contenido de la página (en español).
+- `index.html`: página en español.
+- `en/index.html`: página en inglés. El selector ES / EN arriba a la derecha cambia de idioma.
 - `styles.css`: estilos, con modo oscuro automático y versión para imprimir o guardar en PDF.
 - `.nojekyll`: indica a GitHub Pages que sirva los archivos tal cual.
 
@@ -13,9 +14,10 @@ Página web personal con mi hoja de vida: líder de QA freelance, automatizació
 1. En GitHub, abre **Settings → Pages** del repositorio.
 2. En **Build and deployment**, elige **Deploy from a branch**.
 3. Selecciona la rama `master` y la carpeta `/ (root)`, y guarda.
-4. En unos minutos la página queda en `https://yefortiz.github.io/HojaDeVida/`.
+4. En unos minutos la página queda en `https://yefortiz.github.io/HojaDeVida/` (español)
+   y `https://yefortiz.github.io/HojaDeVida/en/` (inglés).
 
 ## Editar
 
-Todo el texto está en `index.html`. Los datos de contacto (WhatsApp, correo y LinkedIn) aparecen
+El texto en español está en `index.html` y el de inglés en `en/index.html`; si cambias uno, cambia también el otro. Los datos de contacto (WhatsApp, correo y LinkedIn) aparecen
 en la parte superior y en la sección "¿Trabajamos juntos?".
