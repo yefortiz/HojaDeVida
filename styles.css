@@ -200,16 +200,23 @@ p { margin: 0 0 12px; }
 
 .footer { padding: 40px 0; color: var(--muted); font-size: 14px; text-align: center; }
 
-/* Celular: encabezado centrado */
+/* Celular: foto a la izquierda, después del nombre y el título */
 @media (max-width: 720px) {
   .hero { padding: 76px 0 36px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 18px; justify-items: center; text-align: center; }
-  .avatar { grid-column: 1; width: 128px; height: 128px; border-width: 3px; }
-  .hero-text { grid-row: 2; }
-  .eyebrow { margin-bottom: 12px; }
-  .hero h1 { font-size: 40px; }
-  .role { font-size: 18px; }
-  .meta { font-size: 15px; }
+  /* nombre y título arriba; foto a la izquierda con ubicación e idiomas a la derecha */
+  .hero-grid { grid-template-columns: 96px 1fr; column-gap: 16px; row-gap: 0; align-items: center; }
+  .hero-text { display: contents; }
+  .hero-text > * { grid-column: 1 / -1; }
+  .hero-text > .eyebrow { grid-row: 1; justify-self: start; margin-bottom: 14px; }
+  .hero-text > h1 { grid-row: 2; font-size: 40px; }
+  .hero-text > .role { grid-row: 3; font-size: 18px; margin: 8px 0 20px; }
+  .avatar { grid-column: 1; grid-row: 4; width: 96px; height: 96px; border-width: 3px; }
+  .hero-text > .meta:not(.print-only) { grid-column: 2; grid-row: 4; font-size: 15px; line-height: 1.5; }
+  .hero-text > .meta:not(.print-only) span { display: block; }
+  .hero-text > .meta:not(.print-only) span.sep { display: none; }
+  .hero-text > .print-only { grid-row: 5; }
+  .hero-text > .actions { grid-row: 6; }
+  .hero-text > .stats { grid-row: 7; }
   .lang { top: 14px; right: 14px; padding: 3px 3px 3px 10px; }
   .lang a { min-width: 40px; padding: 6px 10px; font-size: 12px; }
   .hero .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 24px; }
