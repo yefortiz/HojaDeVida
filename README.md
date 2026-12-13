@@ -6,6 +6,7 @@ Página web personal con mi hoja de vida: líder de QA freelance, automatizació
 
 - `index.html`: página en español.
 - `en/index.html`: página en inglés. El selector ES / EN arriba a la derecha cambia de idioma.
+- `foto.jpg`: foto de perfil (640 × 640 px). Para cambiarla, reemplaza este archivo por otro cuadrado con el mismo nombre.
 - `styles.css`: estilos, con modo oscuro automático y versión para imprimir o guardar en PDF.
 - `.nojekyll`: indica a GitHub Pages que sirva los archivos tal cual.
 
